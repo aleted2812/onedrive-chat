@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Chat via OneDrive</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://alcdn.msauth.net/browser/2.35.0/js/msal-browser.min.js"></script>
+</head>
+<body>
+
+    <div id="login-container">
+        <h2>Accedi per entrare nella Chat</h2>
+        <button id="login-btn" onclick="login()">Accedi con Microsoft</button>
+    </div>
+
+    <div id="chat-container" style="display: none;">
+        <h2>OneDrive Cloud Chat</h2>
+        <div id="chat-box"></div>
+        <div id="controls">
+            <input type="text" id="username" placeholder="Tuo Nome" value="Utente">
+            <input type="text" id="message" placeholder="Scrivi un messaggio..." onkeypress="if(event.key === 'Enter') sendMessage()">
+            <button onclick="sendMessage()">Invia</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
